@@ -56,8 +56,8 @@ async function atualizarContato(id, contato) {
 }
 
 const novoContato = {
-    "nome": "Guilherme teste PUT",
-    "celular": "11 9 1111-2222",
+    "nome": "Guilherme Moreira",
+    "celular": "11 9 4002-8922",
     "foto": "semFoto.png",
     "email": "guilherme.moreira@gmail.com",
     "endereco": "Av. Estrada bela, 333",
